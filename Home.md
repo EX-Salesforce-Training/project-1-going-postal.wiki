@@ -9,7 +9,6 @@ Make Epics
 * Svc. Cloud - Create a ticket from Web site for missing pkg
 * Notification of Tracking Code
 * Notification of Claim Ticket resolved
-* 
 
 
      Sales
@@ -24,21 +23,21 @@ Lead
 
 Opportunity
 ***
-Create New Oppotrunity
-Track Opportunity Details
-Have a related contract
-Associate Products Opportunity
-Associated contact
+* Create New Oppotrunity
+* Track Opportunity Details
+* Have a related contract
+* Associate Products Opportunity
+* Associated contact
 
 
 Account
 ***
-Create New Account
+* Create New Account
 
 
  Contact
 ***
-Create New Contact
+* Create New Contact
 
 Help
 ***
