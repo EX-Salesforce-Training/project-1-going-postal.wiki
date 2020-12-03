@@ -1,1 +1,1 @@
-<img src = "https://github.com/EX-Salesforce-Training/project-1-going-postal.git/blob/master/project-1-going-postal.wiki" />
+<img src = "https://github.com/EX-Salesforce-Training/project-1-going-postal.git/blob/master/images/p1_Data_Model.jpg" />
