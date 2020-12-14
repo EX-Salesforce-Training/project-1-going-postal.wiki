@@ -14,5 +14,6 @@ issues with local orgs not pushing and pulling data
 what we could do better: 
 
 learn more about git and how use with local and master org 
+
 time management 
   
