@@ -1,4 +1,4 @@
-What went right: 
+_**********What went right: **********_
 
 * We got core functionality 
 
@@ -17,7 +17,7 @@ _********what went wrong: ********_
 
 * issues with local orgs not pushing and pulling data 
 
-what we could do better: 
+_**********what we could do better:**********_ 
 
 l* earn more about git and how use with local and master org 
 
